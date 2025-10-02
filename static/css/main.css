@@ -1,0 +1,48 @@
+body {
+    margin: 0;
+    font-family: sans-serif
+}
+
+ table {
+        
+        border-collapse: collapse; /* makes borders cleaner */
+    }
+
+ /* Center the content */
+        .content {
+            display: flex;
+            flex-direction: column;       /* stack h1 and table */
+            align-items: center;          /* center horizontally */
+            justify-content: flex-start;  /* align towards the top */
+            padding-top: 80px;            /* push it down a bit */
+            min-height: 100vh;            /* take full height of screen */
+        }
+
+        h1 {
+            margin-bottom: 20px;
+        }
+
+        /* Table styling */
+        table {
+            border-collapse: collapse;
+            width: 60%; /* adjust width */
+            text-align: center;
+        }
+
+        th, td {
+            border: 1px solid black;
+            padding: 10px;
+        }
+
+        th {
+            background-color: #f2f2f2;
+        }
+
+        a {
+            text-decoration: none;
+            color: blue;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
